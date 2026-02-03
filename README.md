@@ -42,7 +42,7 @@ A modern web application for tracking income, expenses, and budgets with AI-powe
 git clone https://github.com/Sid20025/personal-finance-tracker.git
 
 # Go into the project folder
-cd [your-app-name]
+cd moneyminder
 
 # Install dependencies
 npm install
